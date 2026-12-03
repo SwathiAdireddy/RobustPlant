@@ -105,6 +105,7 @@ RobustPlant/
 │   ├── resnet18_generalization_comparison.csv
 │   ├── resnet18_generalization_comparison.png
 │   └── plantdoc_prediction_distribution.csv
+├── .gitignore
 └── README.md
 ```
 
