@@ -95,10 +95,10 @@ A suggested repository structure:
 
 ```text
 RobustPlant/
-├── notebooks/
-│   └── RobustPlant_01_Research_Setup.ipynb
 ├── models/
 │   ├── model_information.md
+├── notebooks/
+│   └── RobustPlant_01_Research_Setup.ipynb
 ├── results/
 │   ├── model_comparison.csv
 │   ├── model_comparison.png
