@@ -1,0 +1,3 @@
+Model,Test Accuracy,Macro F1,Weighted F1,Validation Accuracy
+Custom CNN,0.8915,0.8558,0.887,0.8848514608
+ResNet18,0.9476,0.9297,0.9477,0.9516327032
