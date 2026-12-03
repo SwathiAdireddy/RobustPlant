@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoints
+*.pth
+*.pt
+*.keras
+
+# Dataset files
+data/
+datasets/
+
+# Environment files
+.env
+.venv/
+venv/
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
