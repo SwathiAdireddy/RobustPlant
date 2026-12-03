@@ -98,16 +98,13 @@ RobustPlant/
 ├── notebooks/
 │   └── RobustPlant_01_Research_Setup.ipynb
 ├── models/
-│   ├── best_custom_cnn.pth
-│   └── best_resnet18.pth
+│   ├── model_information.md
 ├── results/
 │   ├── model_comparison.csv
 │   ├── model_comparison.png
 │   ├── resnet18_generalization_comparison.csv
 │   ├── resnet18_generalization_comparison.png
 │   └── plantdoc_prediction_distribution.csv
-├── reports/
-│   └── RobustPlant_Research_Report.docx
 └── README.md
 ```
 
