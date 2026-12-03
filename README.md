@@ -106,7 +106,8 @@ RobustPlant/
 │   ├── resnet18_generalization_comparison.png
 │   └── plantdoc_prediction_distribution.csv
 ├── .gitignore
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 Do not commit large datasets or model checkpoints without checking repository size limits and dataset licenses. Add the actual dataset source URLs, license details, notebook, and final artifact paths before publishing.
@@ -124,7 +125,23 @@ Do not commit large datasets or model checkpoints without checking repository si
 
 ## Reproducibility
 
-Experiments were run in Google Colab using PyTorch and Torchvision on a Tesla T4 GPU. Record the exact package versions, dataset revisions, notebook, and data-mapping decisions used for the final public release.
+Experiments were conducted using Google Colab with an NVIDIA Tesla T4 GPU.
+
+### Experimental Environment
+
+- Python: Google Colab environment
+- Framework: PyTorch 2.14.1
+- Torchvision: 0.29.1
+- CUDA: 13.0
+- GPU: NVIDIA Tesla T4
+- NumPy: 2.4.6
+- Pandas: 2.2.3
+- Matplotlib: 3.10.0
+- Scikit-learn: 1.6.1
+
+The training experiments used GPU acceleration. The notebook and experimental results are included in this repository for reference.
+
+For reproducibility, refer to the research notebook for dataset preparation, preprocessing, model architecture, training configuration, and evaluation procedures.
 
 ## Citation and attribution
 
